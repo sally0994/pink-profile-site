@@ -1,0 +1,283 @@
+/* ========== Cards ========== */
+.card {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 1.25rem;
+  padding: 2rem;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 48px rgba(255, 107, 157, 0.08),
+              0 8px 16px rgba(0, 0, 0, 0.04);
+}
+
+:where(.dark) .card {
+  background: #16162A;
+  border-color: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+:where(.dark) .card:hover {
+  box-shadow: 0 24px 48px rgba(255, 107, 157, 0.06),
+              0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* ========== Project Cards ========== */
+.project-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 1.25rem;
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 48px rgba(255, 107, 157, 0.08),
+              0 8px 16px rgba(0, 0, 0, 0.04);
+}
+
+:where(.dark) .project-card {
+  background: #16162A;
+  border-color: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+:where(.dark) .project-card:hover {
+  box-shadow: 0 24px 48px rgba(255, 107, 157, 0.06),
+              0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* ========== Tags ========== */
+.tag {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  background: rgba(255, 107, 157, 0.08);
+  color: #FF6B9D;
+  transition: background 0.3s ease;
+}
+
+.tag:hover {
+  background: rgba(255, 107, 157, 0.15);
+}
+
+/* ========== Header ========== */
+#header.scrolled {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+:where(.dark) #header.scrolled {
+  background: rgba(15, 15, 26, 0.85);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/* ========== Navigation ========== */
+.nav-link {
+  position: relative;
+  color: #6B6B80;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+  padding-bottom: 2px;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background: #FF6B9D;
+  border-radius: 1px;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #FF6B9D;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+:where(.dark) .nav-link {
+  color: #9999B0;
+}
+
+:where(.dark) .nav-link:hover,
+:where(.dark) .nav-link.active {
+  color: #FF6B9D;
+}
+
+/* ========== Mobile Nav ========== */
+.mobile-nav-link {
+  color: #1A1A2E;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.mobile-nav-link:hover {
+  color: #FF6B9D;
+}
+
+:where(.dark) .mobile-nav-link {
+  color: #E8E8F0;
+}
+
+:where(.dark) .mobile-nav-link:hover {
+  color: #FF6B9D;
+}
+
+#mobile-menu.open {
+  display: flex;
+  opacity: 1;
+}
+
+/* ========== Social Icons ========== */
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  background: #F8F8FA;
+  color: #6B6B80;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.social-icon:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  color: white;
+}
+
+.social-icon[data-color="#FF0000"]:hover { background: #FF0000; }
+.social-icon[data-color="#E1306C"]:hover { background: #E1306C; }
+.social-icon[data-color="#69C9D0"]:hover { background: #000; color: #69C9D0; }
+.social-icon[data-color="#333333"]:hover { background: #24292e; }
+.social-icon[data-color="#000000"]:hover { background: #000; }
+
+:where(.dark) .social-icon {
+  background: #1A1A2E;
+  color: #9999B0;
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+:where(.dark) .social-icon:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* ========== Form Inputs ========== */
+.form-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: #F8F8FA;
+  font-size: 0.9rem;
+  color: #1A1A2E;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+  font-family: inherit;
+}
+
+.form-input::placeholder {
+  color: #AAAABD;
+}
+
+.form-input:focus {
+  border-color: #FF6B9D;
+  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+  background: #FFFFFF;
+}
+
+:where(.dark) .form-input {
+  background: #0F0F1A;
+  border-color: rgba(255, 255, 255, 0.1);
+  color: #E8E8F0;
+}
+
+:where(.dark) .form-input::placeholder {
+  color: #555570;
+}
+
+:where(.dark) .form-input:focus {
+  border-color: #FF6B9D;
+  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.15);
+  background: #12121F;
+}
+
+/* ========== Typewriter ========== */
+.typewriter-cursor {
+  animation: blink 1s step-end infinite;
+  color: #FF6B9D;
+  font-weight: 300;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* ========== Scroll Reveal ========== */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--delay, 0s);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========== Custom Scrollbar ========== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF6B9D;
+}
+
+:where(.dark) ::-webkit-scrollbar-thumb {
+  background: #2A2A40;
+}
+
+:where(.dark) ::-webkit-scrollbar-thumb:hover {
+  background: #FF6B9D;
+}
+
+/* ========== Selection ========== */
+::selection {
+  background: #FF6B9D;
+  color: #FFFFFF;
+}
